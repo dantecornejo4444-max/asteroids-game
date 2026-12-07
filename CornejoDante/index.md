@@ -55,8 +55,19 @@ Para jugar Asteroides, se puede abrir el archivo index.html en un navegador web.
 - favicon.svg: contiene el ícono utilizado en la página.
 - README.md: contiene información general del proyecto.
 
+
 ## Controles del juego
 
-Para jugar Asteroides se utiliza el teclado. El jugador puede controlar la nave, desplazarse por el espacio y disparar para destruir los asteroides.
+Revisé el archivo game.js para identificar las teclas que utiliza el juego.
 
-Las teclas específicas se documentarán después de revisar los controles configurados en el código del juego.
+- Flecha izquierda: girar la nave hacia la izquierda.
+- Flecha derecha: girar la nave hacia la derecha.
+- Flecha arriba: acelerar la nave.
+- Barra espaciadora: disparar.
+- Barra espaciadora después de Game Over: reiniciar la partida.
+
+## Reglas básicas
+
+El jugador comienza con tres vidas y debe destruir los asteroides para conseguir puntos.
+
+Cuando se eliminan todos los asteroides, comienza un nuevo nivel. Si se pierden las tres vidas, aparece Game Over y se puede volver a empezar.
