@@ -33,3 +33,12 @@ Además de mis estudios, desarrollo proyectos propios para poner en práctica lo
 - Yunta: prototipo de aplicación diseñado durante mis estudios.
 
 Mi objetivo es seguir mejorando mis conocimientos y crear proyectos cada vez más completos.
+
+
+# Instrucciones del juego Asteroides
+
+## ¿De qué trata el juego?
+
+Asteroides es un juego en el que controlamos una nave espacial y debemos evitar o destruir los asteroides que aparecen durante la partida.
+
+El objetivo es sobrevivir el mayor tiempo posible y conseguir puntos mientras avanzamos en el juego.
