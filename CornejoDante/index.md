@@ -23,3 +23,13 @@ Actualmente estoy aprendiendo y practicando:
 - HTML, CSS y JavaScript para desarrollar páginas web.
 - Python para trabajar con datos.
 - Desarrollo de videojuegos y aplicaciones.
+
+## Proyectos personales
+
+Además de mis estudios, desarrollo proyectos propios para poner en práctica lo que voy aprendiendo.
+
+- DnT404: desarrollo de páginas web y aplicaciones.
+- Pocket Cosmos: proyecto de videojuego.
+- Yunta: prototipo de aplicación diseñado durante mis estudios.
+
+Mi objetivo es seguir mejorando mis conocimientos y crear proyectos cada vez más completos.
