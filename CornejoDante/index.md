@@ -54,3 +54,9 @@ Para jugar Asteroides, se puede abrir el archivo index.html en un navegador web.
 - game.js: contiene la lógica y el funcionamiento del juego.
 - favicon.svg: contiene el ícono utilizado en la página.
 - README.md: contiene información general del proyecto.
+
+## Controles del juego
+
+Para jugar Asteroides se utiliza el teclado. El jugador puede controlar la nave, desplazarse por el espacio y disparar para destruir los asteroides.
+
+Las teclas específicas se documentarán después de revisar los controles configurados en el código del juego.
