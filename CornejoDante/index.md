@@ -42,3 +42,15 @@ Mi objetivo es seguir mejorando mis conocimientos y crear proyectos cada vez má
 Asteroides es un juego en el que controlamos una nave espacial y debemos evitar o destruir los asteroides que aparecen durante la partida.
 
 El objetivo es sobrevivir el mayor tiempo posible y conseguir puntos mientras avanzamos en el juego.
+
+
+## Cómo ejecutar el juego
+
+Para jugar Asteroides, se puede abrir el archivo index.html en un navegador web.
+
+## Archivos principales
+
+- index.html: contiene la estructura de la página del juego.
+- game.js: contiene la lógica y el funcionamiento del juego.
+- favicon.svg: contiene el ícono utilizado en la página.
+- README.md: contiene información general del proyecto.
