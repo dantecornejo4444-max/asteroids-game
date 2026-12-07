@@ -71,3 +71,16 @@ Revisé el archivo game.js para identificar las teclas que utiliza el juego.
 El jugador comienza con tres vidas y debe destruir los asteroides para conseguir puntos.
 
 Cuando se eliminan todos los asteroides, comienza un nuevo nivel. Si se pierden las tres vidas, aparece Game Over y se puede volver a empezar.
+
+
+
+## Mensajes del juego
+
+Durante la partida, el juego muestra información importante para el jugador.
+
+- SCORE: indica los puntos acumulados.
+- NIVEL: muestra el nivel actual.
+- Vidas: aparecen representadas mediante pequeños iconos de naves.
+- GAME OVER: aparece cuando se terminan las tres vidas.
+
+Estos mensajes ayudan a conocer el progreso de la partida y saber cuándo termina el juego.
